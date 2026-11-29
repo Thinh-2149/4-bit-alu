@@ -1,8 +1,8 @@
-# 4-Bit Arithmetic Logic Unit (ALU) in SystemVerilog
+# 4-Bit ALU Signal Lab
 
 An interactive 4-bit ALU built around a SystemVerilog design and an exhaustive, self-checking testbench. The demo shows the selected arithmetic, logic, or shift path and explains how the status flags respond.
 
-[Open the interactive demo](https://thinh-2149.github.io/systemverilog-alu-4bit/) · [View test and synthesis runs](../../actions)
+[Open the interactive demo](https://thinh-2149.github.io/4-bit-alu/) · [View test and synthesis runs](../../actions)
 
 Start with **7 + 1** to see signed overflow, then compare it with **15 + 1** to see an unsigned carry and a zero result. Select a carry stage or output bit to inspect how that bit was produced.
 

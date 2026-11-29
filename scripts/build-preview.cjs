@@ -133,7 +133,7 @@ if (publicBuild) {
         .replace('Review build', '4-bit ALU')
         .replace(' role="tabpanel" aria-labelledby="lab-tab"', '')
         .replace('<button class="inline-button" data-show="profile">View profile preview</button>',
-            '<a href="https://github.com/Thinh-2149/systemverilog-alu-4bit">Source on GitHub</a>')
+            '<a href="https://github.com/Thinh-2149/4-bit-alu">Source on GitHub</a>')
         .replace(/  <main id="profile"[\s\S]*?  <\/main>\r?\n/, '')
         .replace('class="shell mast"', 'class="shell mast public-mast"');
 }
